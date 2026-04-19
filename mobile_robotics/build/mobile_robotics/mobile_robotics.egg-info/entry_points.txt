@@ -1,0 +1,3 @@
+[console_scripts]
+test_node = mobile_robotics.test_node:main
+

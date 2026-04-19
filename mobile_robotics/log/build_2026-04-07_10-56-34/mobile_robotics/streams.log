@@ -1,0 +1,40 @@
+[1.706s] Invoking command in '/home/jos_a/ros2_ws/src/mobile_robotics': PYTHONPATH=/home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mobile_robotics build --build-base /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build install --record /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/install.log --single-version-externally-managed install_data
+[2.391s] running egg_info
+[2.392s] creating build/mobile_robotics/mobile_robotics.egg-info
+[2.392s] writing build/mobile_robotics/mobile_robotics.egg-info/PKG-INFO
+[2.393s] writing dependency_links to build/mobile_robotics/mobile_robotics.egg-info/dependency_links.txt
+[2.393s] writing entry points to build/mobile_robotics/mobile_robotics.egg-info/entry_points.txt
+[2.394s] writing requirements to build/mobile_robotics/mobile_robotics.egg-info/requires.txt
+[2.394s] writing top-level names to build/mobile_robotics/mobile_robotics.egg-info/top_level.txt
+[2.394s] writing manifest file 'build/mobile_robotics/mobile_robotics.egg-info/SOURCES.txt'
+[2.400s] reading manifest file 'build/mobile_robotics/mobile_robotics.egg-info/SOURCES.txt'
+[2.403s] writing manifest file 'build/mobile_robotics/mobile_robotics.egg-info/SOURCES.txt'
+[2.403s] running build
+[2.403s] running build_py
+[2.404s] creating /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build
+[2.404s] creating /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib
+[2.404s] creating /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics
+[2.404s] copying mobile_robotics/test_node.py -> /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics
+[2.405s] copying mobile_robotics/move_forward.py -> /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics
+[2.405s] copying mobile_robotics/__init__.py -> /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics
+[2.405s] running install
+[2.407s] running install_lib
+[2.409s] creating /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics
+[2.410s] copying /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics/test_node.py -> /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics
+[2.410s] copying /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics/move_forward.py -> /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics
+[2.410s] copying /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build/lib/mobile_robotics/__init__.py -> /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics
+[2.412s] byte-compiling /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics/test_node.py to test_node.cpython-310.pyc
+[2.412s] byte-compiling /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics/move_forward.py to move_forward.cpython-310.pyc
+[2.414s] byte-compiling /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics/__init__.py to __init__.cpython-310.pyc
+[2.414s] running install_data
+[2.414s] creating /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/share/ament_index
+[2.415s] creating /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/share/ament_index/resource_index
+[2.416s] creating /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/share/ament_index/resource_index/packages
+[2.416s] copying resource/mobile_robotics -> /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/share/ament_index/resource_index/packages
+[2.416s] copying package.xml -> /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/share/mobile_robotics
+[2.416s] running install_egg_info
+[2.420s] Copying build/mobile_robotics/mobile_robotics.egg-info to /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages/mobile_robotics-0.0.0-py3.10.egg-info
+[2.422s] running install_scripts
+[2.478s] Installing test_node script to /home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/mobile_robotics
+[2.479s] writing list of installed files to '/home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/install.log'
+[2.553s] Invoked command in '/home/jos_a/ros2_ws/src/mobile_robotics' returned '0': PYTHONPATH=/home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jos_a/ros2_ws/src/mobile_robotics/install/mobile_robotics/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mobile_robotics build --build-base /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/build install --record /home/jos_a/ros2_ws/src/mobile_robotics/build/mobile_robotics/install.log --single-version-externally-managed install_data
